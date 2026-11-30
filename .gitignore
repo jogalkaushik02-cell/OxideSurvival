@@ -1,0 +1,16 @@
+# Godot 4 cache and import data
+.godot/
+.import/
+
+# Local saves and crash backups
+*.tmp
+*.bak
+
+# Export output and local presets
+build/
+export/
+export_presets.cfg
+
+# OS junk
+.DS_Store
+Thumbs.db
